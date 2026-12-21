@@ -4,11 +4,11 @@
 
 A prototype decision-support assistant for retail investors. You ask about a stock; it shows what it understood, gives a Buy / Hold / Sell signal with its confidence and dated evidence, and records **your** decision. MSc Intelligent Interactive Systems, Assignment 2, University of Birmingham.
 
-## 📎 Project Materials
+![System diagram](docs/system_diagram.png)
+
+### 📎 Project Materials
 - [📄 Final Report (PDF)](docs/Project_Report.pdf)
 - [🎬 Explanation Video](docs/A3_Trusting_the_Signal.mp4)
-
-![System diagram](docs/system_diagram.png)
 
 Submitted version: tag `v1.0-a2` (https://github.com/CBsbisim/signal-assistant/releases/tag/v1.0-a2)
 
