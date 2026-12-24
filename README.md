@@ -8,7 +8,7 @@ A prototype decision-support assistant for retail investors. You ask about a sto
 
 ### 📎 Project Materials
 - [📄 Final Report (PDF)](docs/Project_Report.pdf)
-- [🎬 Explanation Video](docs/A3_Trusting_the_Signal.mp4)
+- [🎬 Explanation Video](docs/Trusting_the_Signal.mp4)
 
 Submitted version: tag `v1.0-a2` (https://github.com/CBsbisim/signal-assistant/releases/tag/v1.0-a2)
 
